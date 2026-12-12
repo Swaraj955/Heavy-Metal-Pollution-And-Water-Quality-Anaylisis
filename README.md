@@ -56,8 +56,8 @@ Note:** This project is an educational screening prototype. Its predictions are 
  👨‍💻 Author
 Swaraj Malghe
 
-- GitHub Profile: [Swaraj955](https://github.com/Sanket4550)
-- LinkedIn: [Swaraj Malghe](https://www.linkedin.com/in/sanket-divate-2510b2347/)
+- GitHub Profile: [Swaraj955](https://github.com/Swaraj955)
+- LinkedIn: [Swaraj Malghe](https://www.linkedin.com/in/swaraj-malghe-072409347)
 
 Developed as a Machine Learning and Data Science academic project.
 
